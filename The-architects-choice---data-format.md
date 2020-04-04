@@ -1,0 +1,3 @@
+# Why Hjson
+
+Hjson is selected as lib for managing read data. Meaning, the internal format will be Hjson as default. Hjson has built-in apis for rich data interaction such as types, defaultValues etc. And translating all that to other structures would be cumbersome and not add anything besides a boundary. Since Hjson is a small library we not contain it, but let it be used in all layers and modules as replacing hjson could be done fairly easy and Hjsons interal structure allows for various migration paths.
