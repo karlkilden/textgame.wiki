@@ -1,0 +1,3 @@
+In the logic we need a server as Websockets has been elected as method for user-communication. The classic decision will now be, how much do we expose of the game related biz logic in the Server related logic.
+
+The answer here is, we will avoid premature generalization and apply the KISS principle. Meaning, the Server will know exactly what it serves. However it does not want to know where it comes from.
