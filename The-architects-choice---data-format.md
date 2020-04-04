@@ -1,3 +1,7 @@
 # Why Hjson
 
-Hjson is selected as lib for managing read data. Meaning, the internal format will be Hjson as default. Hjson has built-in apis for rich data interaction such as types, defaultValues etc. And translating all that to other structures would be cumbersome and not add anything besides a boundary. Since Hjson is a small library we not contain it, but let it be used in all layers and modules as replacing hjson could be done fairly easy and Hjsons interal structure allows for various migration paths.
+Hjson will be the dataformat of choice. The data will be small enough to not require a db. If it becomes needed, the db can still store hjson.
+
+Hjson is a great format to write in because it's very human friendly, yet can easily translate into json and thus flow in the application.
+
+Should hjson be deemed a deadend later on, it is migrated to json in minutes (all though any e.g. comments in hjson needs to moved to somewhere else.
